@@ -28,5 +28,6 @@ export const env = {
     name: required('DB_NAME'),
     user: required('DB_USER'),
     password: required('DB_PASSWORD'),
+    ssl: process.env.DB_SSL?.toLowerCase() === 'true',
   },
 };
